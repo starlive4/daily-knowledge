@@ -1,268 +1,426 @@
-# Who Governs the Commons?
+*DAILY INTELLECTUAL EXPLORATION · DECEMBER 23, 2026*
 
+# Who Governs the Commons?
 ## How cooperation emerges without central control
 
-**December 23, 2026 · Institutional economics · Game theory · Complex systems · 10–15 minute reading**
+**Institutional economics · Game theory · Complex systems**
+
+*Reading time: 10–15 minutes · English level: B2–C1*
 
 [中文版](article-zh.md)
 
-![Cattle grazing on Epsom Common, England, 2005](https://upload.wikimedia.org/wikipedia/commons/9/9d/Cattle_grazing_on_Epsom_Common_-_geograph.org.uk_-_44130.jpg)
+## 1. A problem that an engineer cannot solve through engineering alone
 
-*Photograph: cattle grazing on Epsom Common, England, 2005 — a real example of grazing on common land, not the hypothetical numerical model below. [Roger Miller](https://commons.wikimedia.org/wiki/File:Cattle_grazing_on_Epsom_Common_-_geograph.org.uk_-_44130.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
+Imagine that you are responsible for a computational server shared by ten engineers. Each engineer needs computational resources to run finite element simulations.
 
-## 1. A problem that engineering alone cannot solve
+The server has 100 CPU cores. Under normal circumstances, each engineer needs only ten cores. However, everyone can reduce their own computation time by requesting more resources.
 
-Imagine ten engineers sharing a computing server with 100 CPU cores. Each engineer wants to finish a simulation as quickly as possible. Instead of requesting ten cores, one requests thirty; another requests fifty.
+One engineer requests 30 cores. Another requests 50. Eventually, everyone starts submitting increasingly demanding jobs.
 
-Soon, the machine is overloaded. Processes compete for memory and computation time. Extra context switching may reduce efficiency. Everyone is pursuing a reasonable individual goal, yet the system performs worse.
+Memory becomes insufficient. Processes compete for resources. Context switching increases. The overall computational efficiency declines.
 
-An obvious technical solution is to introduce a scheduler. But suppose the engineers have equal authority and no administrator can impose a rule. Could they agree on a fair allocation themselves? How would they enforce it? Would their agreement survive when someone could gain by breaking it?
+Everyone is trying to improve their own productivity, yet the collective result is worse.
 
-The fundamental question is no longer about hardware. It is about the **institutions** — rules, expectations and arrangements — that govern the use of a shared resource.
+As a software engineer, your immediate solution might be to introduce a centralized scheduler that allocates computational resources.
 
-## 2. Four kinds of economic goods
+But suppose there is no administrator with the authority to impose such a system. All ten engineers have equal authority.
 
-Economists distinguish goods using two properties:
+Can they establish a sustainable system by themselves?
 
-- **Excludability:** how easily can access be restricted?
-- **Rivalry:** does one person's use reduce what is available to others?
+Must a central authority exist for cooperation to emerge?
 
-| | Rivalrous | Non-rivalrous |
-|---|---|---|
-| Access can be restricted | Private goods: food, clothing | Club goods: a paid digital library with spare capacity |
-| Access is difficult to restrict | Common-pool resources: open fisheries, groundwater | Public goods: street lighting, national defence |
+This question takes us into one of the most important problems in institutional economics: **the governance of common-pool resources.**
 
-![Two-by-two classification of economic goods by rivalry and excludability](assets/goods-classification-en.svg)
+## 2. Not all resources are economically equivalent
 
-***Figure 1.** Common-pool resources combine rival use with costly exclusion. The examples are conditional on access rules and capacity.*
+Economists classify resources according to two fundamental properties:
 
-A mathematical theorem can be used by many people at once. One person's knowledge of it does not reduce anyone else's access to that knowledge. In contrast, once someone catches a fish, that particular fish cannot be caught by someone else.
+**Excludability:** Can someone be prevented from accessing a resource?
 
-A **common-pool resource** combines rival use with difficult or costly exclusion. Notice that the fish swimming in an accessible lake and the fish already in someone's kitchen have different economic characteristics: the latter can be privately possessed even if the former belonged to a common resource.
+**Rivalry:** Does one person's consumption reduce the amount available to others?
 
-The categories also depend on conditions. A toll road may behave like a club good while uncongested, but additional drivers can reduce everyone else's benefit when it becomes congested. A server protected by accounts can exclude outsiders, yet its capacity may function as a common-pool resource *among members of a group* when internal access is difficult to restrict.
+These two properties produce four categories of economic goods.
 
-Classifying a resource is not simply a matter of asking who legally owns it.
+![The four economic categories of goods](assets/goods-classification-en.svg)
 
-## 3. Why individually rational decisions can produce collective losses
+*The four economic categories of goods. Classification can change depending on technology, congestion and institutional arrangements.*
 
-In his influential 1968 essay, Garrett Hardin described the problem of a shared pasture [1]. Consider our own simplified model of ten farmers using a pasture.
+Consider a mathematical theorem. Once it has been published, millions of people can use it simultaneously without reducing its availability.
 
-Each additional cow brings its owner an extra $100 in profit but causes $150 in environmental damage shared equally among all ten farmers.
+A fish, however, is fundamentally different. Once you catch it, nobody else can catch that same fish.
 
-The owner bears only $15 of that damage. Their individual net benefit is:
+Common-pool resources combine two problematic characteristics: excluding potential users is difficult, but individual consumption reduces what remains available to others.
+
+Examples include groundwater, forests, fisheries and shared irrigation systems.
+
+The economic difficulty arises not simply from scarcity, but from the relationship between individual incentives and collective outcomes.
+
+## 3. The tragedy of the commons
+
+Imagine a village with ten farmers who share a pasture.
+
+The pasture can sustainably support 100 cows. Each farmer initially owns ten cows.
+
+Now consider the decision of a single farmer to introduce one additional cow.
+
+Suppose the additional cow produces $100 in private profit but causes $150 in environmental damage, distributed equally among all ten farmers.
+
+The individual farmer experiences only $15 of that damage.
+
+His personal net benefit is therefore:
 
 $$
-100-\frac{150}{10}=85.
+100-\frac{150}{10}=85
 $$
 
-The collective net benefit is different:
+But the collective net benefit is:
 
 $$
-100-150=-50.
+100-150=-50
 $$
 
-| Effect | Individual owner | Entire community |
+The same action is profitable for the individual and harmful to society.
+
+| Economic effect | Individual | Community |
 |---|---:|---:|
 | Additional profit | $100 | $100 |
 | Environmental damage | −$15 | −$150 |
 | Net benefit | +$85 | −$50 |
 
-There is no arithmetic contradiction. The other nine farmers lose $15 each, so $85 minus $135 is exactly −$50.
+This is a **negative externality**: a cost generated by one person's actions but partly imposed on others.
 
-![Diverging bar chart showing individual net benefit of 85 dollars and community net loss of 50 dollars](assets/individual-collective-en.svg)
+If every farmer follows the same reasoning, the pasture may eventually become severely damaged.
 
-***Figure 2.** Individual and collective net benefits calculated from the hypothetical pasture model.*
+Notice something important: nobody needs to be irrational, malicious or ignorant for this outcome to occur.
 
-This is a **negative externality**: some of the cost of an action falls on others. If every farmer follows the same incentive, the resource may be degraded. Importantly, nobody needs to be malicious or irrational for such a result to occur.
+The problem exists in the structure of the incentives.
 
-Suppose there are $n$ farmers, private benefit $B$, and total damage $D$, shared equally. The conflict appears when
+### Experiment with the model
 
-$$
-B-\frac{D}{n}>0,\qquad B-D<0.
-$$
+![Individual versus collective rationality](assets/individual-collective-en.svg)
 
-Together, these conditions mean $D/n < B < D$. If the group grows while total damage and private benefit remain constant, the actor bears a smaller fraction of the damage. These assumptions are hypothetical, not measurements of an actual pasture.
+Try increasing the number of farmers while keeping the total damage unchanged.
 
-Ask yourself: if you want to change the result, is asking people to be less selfish enough? Or could you change the incentives so that restraint becomes individually beneficial?
+You will discover that the individual's incentive to exploit the resource becomes stronger because the personal share of the environmental cost becomes smaller.
 
-## 4. A third possibility: self-governance
+This simplified model illustrates why cooperation can become difficult as a group grows.
 
-Two familiar responses to resource overuse are private ownership and external regulation. Private ownership may help when costs can be contained within a clearly defined property. External regulation may be appropriate when an independent authority can monitor and enforce sensible limits.
+## 4. The woman who challenged the conventional solution
 
-Political scientist Elinor Ostrom investigated a third possibility: resource users can sometimes organize and enforce their own rules. Her book *Governing the Commons* (1990) examines both successful and unsuccessful institutions managing shared resources [2]. She received the 2009 Nobel Memorial Prize in Economic Sciences for her work on economic governance [3].
+<table width="100%"><tr><td width="28%" valign="top"><img src="https://ostromworkshop.indiana.edu/images/people/elinor-ostrom.jpg" alt="Elinor Ostrom" width="200"></td><td valign="top"><strong>Elinor Ostrom (1933–2012)</strong><p>An American political scientist who received the 2009 Nobel Prize in Economic Sciences for her research into economic governance, particularly shared resources.</p></td></tr></table>
 
-![Elinor Ostrom on December 9, 2009](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Nobel_Laureate_Elinor_Ostrom_%28Economics%29_2_%284171860780%29.jpg/960px-Nobel_Laureate_Elinor_Ostrom_%28Economics%29_2_%284171860780%29.jpg)
+For a long time, two conventional solutions dominated discussions about the tragedy of the commons.
 
-*Photograph: Elinor Ostrom, December 9, 2009. [US Embassy Sweden](https://commons.wikimedia.org/wiki/File:Nobel_Laureate_Elinor_Ostrom_%28Economics%29_2_%284171860780%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+The first was **privatization**. Divide the pasture into privately owned areas so that each farmer bears the consequences of damaging their own land.
 
-This does not mean that every community can cooperate automatically, or that markets and governments are unnecessary. It means that the relevant institutions vary, and a single universal prescription misses important differences.
+The second was **centralized regulation**. Establish an authority that determines how many cows each farmer may own and punishes those who violate the rules.
 
-A community might define who may use a pasture, agree on herd limits, appoint people to monitor grazing, and establish a procedure to resolve disputes. Such rules are neither unrestricted access nor necessarily a hierarchy imposed from outside.
+Both solutions can work under certain conditions.
 
-## 5. Irrigation: the infrastructure is only half the system
+But Ostrom asked a different question: what if the people using the resource could create and enforce their own institutions?
 
-Consider an irrigation canal delivering water to farms. The upstream farmers can take water first, leaving less for the downstream farmers. However, everyone may depend on cooperation to keep the canal functioning.
+Rather than relying exclusively on theoretical models, she investigated actual communities and their management of natural resources.
 
-In an illustrative arrangement, members could agree on a rotating distribution schedule. Each member contributes labour or money toward repairs. The community observes whether members take their agreed share and has a procedure to handle violations.
+Her research demonstrated that neither privatization nor centralized government control is universally necessary for sustainable resource management. [1–3]
 
-![Schematic irrigation canal connecting upstream, midstream, and downstream farms with shared governance](assets/irrigation-system-en.svg)
+This introduced a third possibility: **self-governance**.
 
-***Figure 3.** A conceptual illustration of irrigation governance; it does not depict a specific Nepalese irrigation system.*
+![Privatization, central control, and self-governance](assets/governance-models-en.svg)
 
-Ostrom's research on irrigation in Nepal presents evidence against the assumption that government-managed systems necessarily outperform farmer-managed ones [4, 5]. This is not a claim that traditional infrastructure is always superior. Rather, engineering improvements must be assessed together with the arrangements that govern water allocation and maintenance.
+The significance of Ostrom's discovery is not that decentralized systems are always superior.
 
-![Irrigation canal from Itram Khola in Chanaute, Surkhet, Nepal, 2016](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Chanaute_12.jpg/960px-Chanaute_12.jpg)
+It is that the traditional choice between markets and governments is incomplete.
 
-*Photograph: irrigation canal in Chanaute, Birendranagar, Surkhet, Nepal, 2016. A real example of local irrigation infrastructure; this particular canal is not identified here as one of Ostrom's study sites. [Janak Poudel](https://commons.wikimedia.org/wiki/File:Chanaute_12.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
+## 5. A real-world case: irrigation systems
 
-Imagine replacing a canal that required frequent collective repairs with a more durable structure. The technical improvement might reduce maintenance needs, but it could also change the bargaining relationship between upstream and downstream users. Whether the final outcome improves depends on how rules and behaviour adapt.
+<table width="100%">
+<tr>
+<td rowspan="2" width="60%" valign="middle"><img src="https://storage.googleapis.com/cgiarorg/2023/01/Irrigation_Nepal-scaled.jpg" alt="Farmer maintaining an irrigation canal in Nepal" width="100%"></td>
+<td width="40%" valign="middle"><img src="https://fmistnepal.wordpress.com/wp-content/uploads/2014/04/scan-111222-0021-copy.jpg" alt="Farmers managing a shared irrigation weir" width="100%"></td>
+</tr>
+<tr>
+<td valign="middle"><img src="https://media-s3-us-east-1.ceros.com/ifpri/images/2023/02/23/ebaa6f45202de01ec6a3bbb5d7b56e1a/3-dsc08545.png" alt="Conversation beside an irrigation canal" width="100%"></td>
+</tr>
+</table>
 
-An engineer asks whether the canal is physically reliable. Institutional economics asks a complementary question: are the relationships that keep it working and allocate its water reliable?
+Imagine a farming community in Nepal that depends on a shared irrigation canal.
 
-## 6. How the future changes the present
+Farmers living upstream have a geographical advantage. They can extract water before it reaches farmers downstream.
 
-Game theory provides a useful simplified explanation. Imagine two farmers choosing either to cooperate (C) or exploit (D). The numbers below are hypothetical payoffs, listed for A and B respectively.
+Without effective rules, upstream farmers might consume excessive amounts of water, leaving insufficient supplies for everyone else.
+
+However, upstream farmers also depend on the continued maintenance of the irrigation infrastructure. Repairing a damaged canal may require the labour and cooperation of the entire community.
+
+This creates mutual dependence.
+
+A community could establish rules governing water distribution, maintenance responsibilities and penalties for excessive consumption.
+
+The farmers are no longer participating in a single, isolated transaction. They are participating in a continuing relationship.
+
+Ostrom's research on irrigation systems in Nepal challenged the assumption that government-managed infrastructure necessarily produces better outcomes than farmer-managed systems. [2]
+
+Similar institutional principles have also been studied in long-lasting Japanese irrigation systems. [4]
+
+The lesson is subtle: improving the physical infrastructure does not automatically improve the social system responsible for operating it.
+
+A technically superior irrigation canal may perform poorly if its institutional arrangements are ineffective.
+
+A civil engineer may be accustomed to asking whether a structure is mechanically stable. Institutional economics introduces another question: **is the system of human cooperation surrounding that structure stable?**
+
+## 6. How future interactions change present behaviour
+
+Let us return to the pasture.
+
+Suppose that each farmer can choose between cooperation and exploitation. To simplify the problem, imagine two representative farmers with the following payoffs:
+
+### Prisoner's dilemma
+
+*Each cell shows the payoff to Farmer A and Farmer B, respectively.*
 
 | | B cooperates | B exploits |
 |---|---|---|
-| A cooperates | (3, 3) | (0, 5) |
-| A exploits | (5, 0) | (1, 1) |
+| **A cooperates** | **3, 3** — Mutual benefit | 0, 5 |
+| **A exploits** | 5, 0 | **1, 1** — Mutual loss |
 
-If B cooperates, A can improve their immediate payoff from 3 to 5 by exploiting. If B exploits, A gets 1 instead of 0 by also exploiting. The same logic holds for B. Mutual exploitation is the one-period Nash equilibrium: neither can improve their payoff by changing their own action alone.
+If Farmer B cooperates, Farmer A receives a higher payoff by exploiting: 5 instead of 3.
 
-Yet mutual cooperation gives both players more than mutual exploitation.
+If Farmer B exploits, Farmer A still receives a higher payoff by exploiting: 1 instead of 0.
 
-Now imagine that the game repeats indefinitely. Both farmers agree to cooperate unless someone exploits; after a violation, both exploit forever. This is called a **grim-trigger strategy**. Assume actions can be observed, and future payoffs are discounted by a factor $\delta$, with $0\leq\delta<1$ [6].
+Therefore, in a single interaction, exploitation is the rational strategy for both farmers under these assumptions.
 
-The value of continuing to cooperate is a geometric series:
+The resulting outcome is called a **Nash equilibrium**: neither participant can improve their own payoff by changing their strategy alone.
 
-$$
-V_C=3+3\delta+3\delta^2+\cdots=\frac{3}{1-\delta}.
-$$
+But what happens if these farmers interact repeatedly?
 
-The value of exploiting once and then receiving the lower payoff forever is:
+Suppose both farmers adopt the following strategy: cooperate initially, but permanently stop cooperating if the other farmer exploits them.
 
-$$
-V_D=5+\frac{\delta}{1-\delta}.
-$$
+Introduce a discount factor, $\delta$, representing how much a farmer values future rewards relative to immediate rewards.
 
-Cooperation is preferable when
+If both farmers cooperate indefinitely, the total discounted payoff is:
 
 $$
-\frac{3}{1-\delta}\geq5+\frac{\delta}{1-\delta}.
+V_C=3+3\delta+3\delta^2+\cdots
 $$
 
-Multiplying by $1-\delta$ gives $3\geq5-4\delta$, or
+Using the formula for a geometric series:
 
 $$
-\boxed{\delta\geq0.5.}
+V_C=\frac{3}{1-\delta}
 $$
 
-| Discount factor | Cooperation | Exploit once, then mutual exploitation |
-|---:|---:|---:|
-| 0.4 | 5.00 | 5.67 |
-| 0.5 | 6.00 | 6.00 |
-| 0.8 | 15.00 | 9.00 |
+If one farmer exploits the other today, he receives 5 immediately. However, cooperation then collapses, and he receives only 1 in every subsequent period.
 
-![Discounted payoff curves for cooperation and immediate exploitation intersect at discount factor 0.5 and payoff 6](assets/repeated-game-en.svg)
+$$
+V_D=5+\frac{\delta}{1-\delta}
+$$
 
-***Figure 4.** Curves calculated directly from the two payoff equations. The crossover at δ = 0.5 follows from these hypothetical payoffs.*
+Cooperation becomes economically rational when:
 
-Under these assumptions, continued cooperation can be supported by self-interest when enough value is placed on future outcomes. The threshold is specific to these payoffs and the chosen strategy; it is not a universal constant.
+$$
+V_C\geq V_D
+$$
 
-Real life complicates the model. People can misunderstand an action, forget a promise, face an unexpected emergency, or disagree about a rule. Permanent punishment may destroy cooperation after one accidental mistake. Monitoring, communication and proportionate consequences can matter more than an unforgiving strategy.
+Substituting and simplifying:
 
-This is where the game-theory model and empirical institutional research meet: rules change what participants can expect from each other.
+$$
+\frac{3}{1-\delta}\geq5+\frac{\delta}{1-\delta}
+$$
 
-## 7. The architecture of durable institutions
+$$
+3\geq5-4\delta
+$$
 
-Ostrom identified recurring features of institutions that have managed common resources over long periods [2, 4, 5]. Here is a practical interpretation of eight principles:
+$$
+\boxed{\delta\geq0.5}
+$$
 
-| Feature | Why it helps |
+This is a remarkable result.
+
+Under this particular model, cooperation can be sustained by self-interest alone, provided that participants value future interactions sufficiently and can credibly respond to exploitation.
+
+### The economics of cooperation
+
+![Discounted payoff versus discount factor](assets/repeated-game-en.svg)
+
+This is why a person's behaviour may change when they expect to interact with the same community for twenty years rather than twenty minutes.
+
+The threshold of 0.5 is specific to our hypothetical payoff matrix. It is not a universal law of human cooperation.
+
+## 7. The architecture of successful institutions
+
+Ostrom identified eight recurring characteristics of durable resource-management institutions.
+
+| Principle | Practical meaning |
 |---|---|
-| Know who and what is covered | Reduces conflict over access. |
-| Fit rules to local conditions | Avoids requirements disconnected from the real system. |
-| Let affected users help revise rules | Draws on local knowledge and strengthens legitimacy. |
-| Observe use and resource conditions | Makes violations and depletion detectable. |
-| Apply proportionate, escalating penalties | Discourages violations without destroying cooperation unnecessarily. |
-| Provide accessible dispute resolution | Resolves ambiguity before conflict grows. |
-| Recognize users' ability to organize | Protects workable local arrangements from arbitrary disruption. |
-| Coordinate at several levels when necessary | Addresses problems too large for one local group. |
+| Clear boundaries | Identify legitimate users and the resource being managed. |
+| Locally appropriate rules | Adapt restrictions and responsibilities to actual conditions. |
+| Collective decision-making | Allow affected users to participate in changing the rules. |
+| Monitoring | Make resource conditions and user behaviour observable. |
+| Graduated sanctions | Increase penalties for repeated or more serious violations. |
+| Conflict resolution | Provide affordable ways to settle disputes. |
+| Recognition of self-governance | Allow communities to establish legitimate rules. |
+| Nested organization | Coordinate governance across multiple scales. |
 
-These are findings about institutional design, not a checklist that guarantees success. For example, transparent monitoring may reveal excessive water extraction, but it cannot solve the problem if powerful users can ignore every consequence.
+These principles are empirical observations about durable institutions, not a mathematical guarantee that any community following them will succeed. [2, 3]
 
-A useful analogy is the architecture of a distributed software system. Defined interfaces, observable states, validation rules and error-handling procedures help components coordinate. Human institutions also need coordination, although humans can interpret rules, negotiate exceptions and deliberately change their objectives.
+Notice how similar some of these principles are to software architecture.
 
-## 8. From water systems to distributed computing
+A distributed software system needs clearly defined interfaces, observable states, validation rules, error-handling mechanisms and coordination between components.
 
-Bitcoin provides an interesting analogy. Independent nodes check blocks against consensus rules, while participants decide which software to run. A disagreement about protocol changes cannot necessarily be resolved by one administrator ordering every participant to upgrade.
+A functioning human institution needs comparable mechanisms, although human behaviour is considerably more complex than software behaviour.
 
-Compare this with a water-sharing community: both systems need rules, observation, and ways to deal with behaviour that violates shared expectations.
+The analogy suggests that institutions can be understood as a form of social architecture.
 
-The analogy has limits. Many protocol validation decisions are deterministic: given the same inputs and relevant rules, they produce the same result. Human conflicts frequently involve ambiguous evidence, competing values and negotiations. Bitcoin itself is also not a straightforward example of a common-pool natural resource.
+## 8. From irrigation systems to Bitcoin
 
-The lesson is not that an irrigation community should use a blockchain. It is that no single decision-maker is always necessary for coordination, and that decentralized systems still require rules and mechanisms for dealing with disagreement.
+Consider how Bitcoin nodes establish consensus and how the network might adopt post-quantum cryptography.
 
-## 9. Polycentric governance
+Let us examine that problem from Ostrom's perspective.
 
-*Polycentric* describes arrangements with multiple centres of decision-making. For a river basin, local communities might determine the timing of irrigation while broader institutions coordinate overall extraction limits and handle disputes between communities.
+Bitcoin does not have a single administrator who can force every participant to adopt new software. Instead, developers, miners, node operators and other participants interact through technical rules and economic incentives.
 
-![Polycentric governance schematic connecting regional coordination, local communities, and individual users](assets/polycentric-governance-en.svg)
+There are interesting parallels:
 
-***Figure 5.** A simplified example of coordination across scales, with local decision-making and connections among communities.*
+| Institutional economics | Bitcoin |
+|---|---|
+| Rules governing participation | Protocol and consensus rules |
+| Monitoring | Independent transaction and block validation |
+| Enforcement | Rejection of invalid blocks |
+| Collective rule modification | Proposals and voluntary software adoption |
+| Institutional conflict | Disagreements over protocol changes |
 
-Local decision-making can use detailed information that would be expensive for a remote authority to obtain. Regional coordination can address effects that cross local boundaries. These levels may overlap, negotiate and sometimes conflict; polycentric governance is not simply a hierarchy or a synonym for decentralization [4].
+However, the analogy has limits.
 
-The connection to domain decomposition in numerical computing is instructive: divide responsibilities into manageable parts, but preserve coordination where parts interact. Unlike numerical subdomains, human groups may disagree about objectives, power and the distribution of costs.
+A Bitcoin node rejects an invalid block according to deterministic computational rules. A village community must often interpret intentions, negotiate exceptions and resolve ambiguous situations.
 
-Local institutions can fail through capture by powerful members, discrimination or poor coordination. Some problems require external enforcement or broader authority. The goal is not to declare one organization inherently best, but to determine which arrangements match the problem.
+Furthermore, Bitcoin is not itself a straightforward example of a common-pool natural resource.
 
-## 10. The intellectual lesson
+The useful connection is that both systems face a governance problem: how can independent participants coordinate their behaviour without relying entirely on a central authority?
 
-When a system fails, we often look for a person to blame. Sometimes blame is appropriate; but a deeper analysis also asks what incentives, information and enforcement mechanisms produce the observed result.
+Decentralization does not mean the absence of rules. In many circumstances, it means that rules must be designed especially carefully.
 
-In material science, large-scale properties arise partly from interactions between smaller components. Social outcomes likewise emerge from individual interactions. Unlike physical particles, people can deliberately redesign the rules under which they interact.
+## 9. Polycentric governance: beyond centralization and decentralization
 
-A group of rational people does not necessarily produce a rational collective outcome. Durable institutions can help align individual interests and collective welfare — but only under conditions that must be investigated rather than assumed.
+One of Ostrom's most important ideas is **polycentric governance**.
+
+The word *polycentric* means having multiple centres of decision-making.
+
+Instead of assuming that a system must be either completely centralized or completely decentralized, polycentric governance allows different authorities to operate at different scales.
+
+![A simplified illustration of governance across multiple scales](assets/polycentric-governance-en.svg)
+
+*A simplified illustration of governance across multiple scales, with local autonomy and broader coordination.*
+
+For example, a river basin might require regional coordination to determine sustainable total water extraction. Individual villages could then determine their own local water-distribution arrangements.
+
+Different levels solve different problems.
+
+This approach resembles domain decomposition in numerical computing: instead of treating every aspect of a complex system as one indivisible problem, we divide responsibilities while maintaining coordination between interconnected parts.
+
+Ostrom's Nobel lecture argues for studying this diversity of institutional arrangements rather than assuming that one universal organizational model is optimal. [2]
+
+Nevertheless, local communities can also suffer from corruption, unequal power, discrimination and coordination failures. Polycentric governance is a possible solution, not an automatic guarantee of fairness or efficiency.
+
+## 10. The deeper intellectual lesson
+
+Today's article is not fundamentally about cows, irrigation canals or Bitcoin.
+
+It is about the relationship between individual behaviour and system-level outcomes.
+
+In mechanics, the macroscopic behaviour of a material emerges from interactions between its microscopic components.
+
+In institutional economics, collective outcomes emerge from interactions between individuals, shaped by rules, incentives, information and expectations.
+
+The important difference is that human beings can deliberately modify the rules governing their own interactions.
+
+This gives societies a remarkable ability: they can redesign the conditions under which cooperation becomes rational.
+
+When you encounter a failing organization, an inefficient market or a dysfunctional community, resist the temptation to explain everything through the personal qualities of its members.
+
+Instead, examine the incentives, information flows, enforcement mechanisms and expectations of future interaction.
+
+Sometimes, changing the system is more effective than trying to change the people within it.
+
+**Rational individuals do not necessarily produce a rational society. Well-designed institutions can help align individual rationality with collective welfare.**
+
+---
 
 ## Key vocabulary
 
-| Word or phrase | Plain English definition |
+| Word or expression | Meaning in English |
 |---|---|
-| Irrigation | Supplying water to land for crops. |
-| Analogy | A comparison based on a relevant similarity. |
-| Deterministic | Producing the same result under the same relevant conditions and inputs. |
-| Polycentric | Having multiple centres of decision-making. |
-| River basin | An area of land whose water drains into a river and its tributaries. |
-| Domain decomposition | Dividing a computational domain into coordinated subdomains. |
-| Reciprocity | Responding to others' actions in kind, or exchanging mutual benefits. |
-| Quantitative | Related to quantities that can be measured numerically. |
-| Externality | An effect of an action on others not fully reflected in the actor's own costs or benefits. |
+| Excludability | The ability to prevent someone from using a resource. |
+| Rivalry | A condition in which one person's consumption reduces availability for others. |
+| Depletion | The gradual reduction or exhaustion of a resource. |
+| Externality | A consequence of an action imposed on someone outside the transaction. |
+| Incentive | Something that encourages a particular behaviour. |
+| Governance | The processes and rules through which a system is managed. |
+| Exploitation | Using a resource or situation for one's own advantage, often at others' expense. |
+| Reciprocity | Responding to another person's behaviour with similar behaviour. |
+| Sanction | A penalty imposed for violating a rule. |
+| Polycentric | Having multiple centres of authority or decision-making. |
+| Institutional arrangement | A system of rules, responsibilities and relationships governing behaviour. |
+| Collective welfare | The overall well-being of a group. |
 
-## References
+## References and further reading
 
-1. Hardin, G. (1968). *The Tragedy of the Commons*. Science, 162(3859), 1243–1248. [DOI](https://doi.org/10.1126/science.162.3859.1243)
-2. Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press. [DOI](https://doi.org/10.1017/CBO9780511807763)
-3. Royal Swedish Academy of Sciences (2009). [Prize in Economic Sciences: press release](https://www.nobelprize.org/uploads/2018/06/press-7.pdf).
-4. Ostrom, E. (2009). [Beyond Markets and States: Polycentric Governance of Complex Economic Systems](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf). Nobel Prize lecture.
-5. Ostrom, E. (1993). *Design principles in long-enduring irrigation institutions*. Water Resources Research, 29(7), 1907–1912. [DOI](https://doi.org/10.1029/92WR02991)
-6. MIT OpenCourseWare. [Infinitely-Repeated Games, Lecture 15, Game Theory with Engineering Applications](https://live.ocw.mit.edu/courses/6-254-game-theory-with-engineering-applications-spring-2010/5a158a7558165d0e22b5b27fcfa01713_MIT6_254S10_lec15.pdf).
+<table><tr><td width="100" valign="top"><img src="https://martinsfontespaulista.vteximg.com.br/arquivos/ids/164454-800-800/36280_detalhes.jpg?v=637213578583230000" alt="Governing the Commons" width="110"></td><td valign="top"><strong>1. Governing the Commons</strong><p>Elinor Ostrom, 1990 · Cambridge University Press</p><p>The foundational book on self-governing institutions and common-pool resources.</p><a href="https://doi.org/10.1017/CBO9780511807763">Read via DOI</a></td></tr></table>
+
+**2. Beyond Markets and States: Polycentric Governance of Complex Economic Systems**
+
+Elinor Ostrom, 2009 · Nobel Prize Lecture
+
+The primary source I recommend reading after today's article. It explains the empirical and theoretical foundations of polycentric governance.
+
+[Read the full lecture (free PDF)](https://www.nobelprize.org/uploads/2018/06/ostrom_lecture.pdf)
+
+**3. Design Principles of Robust Property Rights Institutions**
+
+Elinor Ostrom, 2009 · Lincoln Institute of Land Policy
+
+A further examination of the institutional characteristics associated with successful resource management.
+
+[Read the research paper](https://www.lincolninst.edu/publications/conference-papers/design-principles-robust-property-rights-institutions/)
+
+**4. Design Principles in Long-Enduring Institutions of Japanese Irrigation Common-Pool Resources**
+
+Ashutosh Sarker and Tadao Itoh, 2001 · Agricultural Water Management
+
+An empirical application of Ostrom's principles to irrigation systems in Japan.
+
+[Read the academic paper](https://doi.org/10.1016/S0378-3774(00)00125-6)
+
+Image sources: [Ostrom Workshop](https://ostromworkshop.indiana.edu/), [CGIAR](https://www.cgiar.org/news-events/news/more-than-a-drop-in-the-bucket-addressing-food-security-in-nepal-through-improved-sustainable-irrigation/), [FMIST Nepal](https://fmistnepal.wordpress.com/2014/04/09/introduction/), [IFPRI](https://www.ifpri.org/blog/nepal-irrigation-systems/), [book cover](https://www.martinsfontespaulista.com.br/governing-the-commons---the-evolution-of-institutions-for-collective-action-36280/p).
+
+---
 
 ## Test your understanding
 
-1. A lake is freely accessible to local residents, and every fish caught reduces the number available to others. How should the fishery be classified within that community?
-   - A. Private good
-   - B. Public good
-   - C. Common-pool resource
-   - D. Club good
-2. Twenty farmers share a pasture. One additional cow creates $80 in private profit and $200 in total damage, shared equally. What are the individual and collective net benefits?
-   - A. +$70 and −$120
-   - B. +$80 and −$200
-   - C. −$120 and +$70
-   - D. +$70 and +$120
-3. In the repeated-game model above, when the discount factor is 0.4, which strategy has the higher discounted payoff given the other player follows the grim-trigger strategy?
-   - A. Permanent mutual cooperation
-   - B. Exploit immediately, then experience mutual exploitation
-   - C. Both are equal
-   - D. The discount factor cannot affect the result
+Answer these three questions without looking back at the article if possible. They test your understanding of the underlying mechanisms rather than your ability to memorize definitions.
+
+**Question 1 — Core principle**
+
+A lake is freely accessible to local residents. Every fish caught reduces the number of fish available to others. How should the fishery be classified?
+
+- A. A private good
+- B. A public good
+- C. A common-pool resource
+- D. A club good
+
+**Question 2 — Quantitative application**
+
+Twenty farmers share a pasture. An additional cow generates $80 in private profit and $200 in total environmental damage, distributed equally among all farmers. What are the individual and collective net benefits?
+
+- A. +$70 and −$120
+- B. +$80 and −$200
+- C. −$120 and +$70
+- D. +$70 and +$120
+
+**Question 3 — Logical reasoning**
+
+Using the repeated-game payoff model in Section 6, suppose the discount factor is 0.4. Which strategy produces the higher discounted payoff?
+
+- A. Permanent mutual cooperation
+- B. Immediate exploitation followed by mutual exploitation
+- C. Both strategies produce identical payoffs
+- D. The discount factor cannot affect the result
