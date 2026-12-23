@@ -6,9 +6,9 @@
 
 [English edition](article-en.md)
 
-![乡村公共牧场和放牧牛群的场景插图](assets/cover-pasture.png)
+![2005 年英国 Epsom Common 公地上的放牧牛群](https://upload.wikimedia.org/wikipedia/commons/9/9d/Cattle_grazing_on_Epsom_Common_-_geograph.org.uk_-_44130.jpg)
 
-*图：为本文生成的假想公共牧场场景，AI 插画，并非真实地点照片。*
+*照片：2005 年英国 Epsom Common 公地上的放牧牛群。这是真实的公地放牧场景，而非下文假设模型的实地照片。[Roger Miller](https://commons.wikimedia.org/wiki/File:Cattle_grazing_on_Epsom_Common_-_geograph.org.uk_-_44130.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ## 一、一个仅靠工程技术无法解决的问题
 
@@ -98,6 +98,10 @@ $$
 
 她在 1990 年出版的《公共事物的治理之道》中，对共同资源治理中的成功与失败案例进行了比较研究 [2]。2009 年，她因经济治理研究获得诺贝尔经济学奖 [3]。
 
+![2009 年 12 月 9 日的埃莉诺·奥斯特罗姆](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Nobel_Laureate_Elinor_Ostrom_%28Economics%29_2_%284171860780%29.jpg/960px-Nobel_Laureate_Elinor_Ostrom_%28Economics%29_2_%284171860780%29.jpg)
+
+*照片：埃莉诺·奥斯特罗姆，2009 年 12 月 9 日。[US Embassy Sweden](https://commons.wikimedia.org/wiki/File:Nobel_Laureate_Elinor_Ostrom_%28Economics%29_2_%284171860780%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+
 这一发现并不意味着地方自治总能成功，也不意味着市场和政府不再必要。其意义在于：现实中的制度安排具有多样性，无法用一种万能方案解释。
 
 一个共同体可以确定使用资格、规定放牧数量、监督规则执行，并建立解决争议的程序。这既不是毫无限制的开放访问，也不一定是由外部权威强制施加的层级管理。
@@ -113,6 +117,10 @@ $$
 ***图 3.** 灌溉治理关系的概念示意图，并非尼泊尔某一真实灌溉系统的地图或照片。*
 
 奥斯特罗姆对尼泊尔灌溉系统的研究，提供了反对“政府管理的系统必然比农民自治的系统表现更好”这一预设的证据 [4, 5]。这不是说传统设施一定优于现代设施，而是说水资源分配与维护的制度安排需要和物理设施一同考察。
+
+![2016 年尼泊尔 Surkhet 地区 Chanaute 的灌溉渠道](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Chanaute_12.jpg/960px-Chanaute_12.jpg)
+
+*照片：2016 年尼泊尔 Surkhet 地区 Birendranagar 的 Chanaute 灌溉渠道。这是实际灌溉基础设施的照片，但不表示该渠道就是奥斯特罗姆研究的具体地点。[Janak Poudel](https://commons.wikimedia.org/wiki/File:Chanaute_12.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 假如原有渠道经常需要全村集体出力修缮，改造后更加坚固，集体维修的需要减少了。这项工程改进也可能改变上下游农民之间的合作关系。最终效果取决于规则和行为能否适应新条件。
 

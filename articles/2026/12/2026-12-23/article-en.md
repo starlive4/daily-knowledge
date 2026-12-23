@@ -6,9 +6,9 @@
 
 [中文版](article-zh.md)
 
-![An illustrated communal pasture with cattle and a rural village](assets/cover-pasture.png)
+![Cattle grazing on Epsom Common, England, 2005](https://upload.wikimedia.org/wikipedia/commons/9/9d/Cattle_grazing_on_Epsom_Common_-_geograph.org.uk_-_44130.jpg)
 
-*Illustration: a fictional communal pasture, AI-generated for this article; not a photograph of a documented location.*
+*Photograph: cattle grazing on Epsom Common, England, 2005 — a real example of grazing on common land, not the hypothetical numerical model below. [Roger Miller](https://commons.wikimedia.org/wiki/File:Cattle_grazing_on_Epsom_Common_-_geograph.org.uk_-_44130.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).*
 
 ## 1. A problem that engineering alone cannot solve
 
@@ -92,6 +92,10 @@ Two familiar responses to resource overuse are private ownership and external re
 
 Political scientist Elinor Ostrom investigated a third possibility: resource users can sometimes organize and enforce their own rules. Her book *Governing the Commons* (1990) examines both successful and unsuccessful institutions managing shared resources [2]. She received the 2009 Nobel Memorial Prize in Economic Sciences for her work on economic governance [3].
 
+![Elinor Ostrom on December 9, 2009](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Nobel_Laureate_Elinor_Ostrom_%28Economics%29_2_%284171860780%29.jpg/960px-Nobel_Laureate_Elinor_Ostrom_%28Economics%29_2_%284171860780%29.jpg)
+
+*Photograph: Elinor Ostrom, December 9, 2009. [US Embassy Sweden](https://commons.wikimedia.org/wiki/File:Nobel_Laureate_Elinor_Ostrom_%28Economics%29_2_%284171860780%29.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
+
 This does not mean that every community can cooperate automatically, or that markets and governments are unnecessary. It means that the relevant institutions vary, and a single universal prescription misses important differences.
 
 A community might define who may use a pasture, agree on herd limits, appoint people to monitor grazing, and establish a procedure to resolve disputes. Such rules are neither unrestricted access nor necessarily a hierarchy imposed from outside.
@@ -107,6 +111,10 @@ In an illustrative arrangement, members could agree on a rotating distribution s
 ***Figure 3.** A conceptual illustration of irrigation governance; it does not depict a specific Nepalese irrigation system.*
 
 Ostrom's research on irrigation in Nepal presents evidence against the assumption that government-managed systems necessarily outperform farmer-managed ones [4, 5]. This is not a claim that traditional infrastructure is always superior. Rather, engineering improvements must be assessed together with the arrangements that govern water allocation and maintenance.
+
+![Irrigation canal from Itram Khola in Chanaute, Surkhet, Nepal, 2016](https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Chanaute_12.jpg/960px-Chanaute_12.jpg)
+
+*Photograph: irrigation canal in Chanaute, Birendranagar, Surkhet, Nepal, 2016. A real example of local irrigation infrastructure; this particular canal is not identified here as one of Ostrom's study sites. [Janak Poudel](https://commons.wikimedia.org/wiki/File:Chanaute_12.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 Imagine replacing a canal that required frequent collective repairs with a more durable structure. The technical improvement might reduce maintenance needs, but it could also change the bargaining relationship between upstream and downstream users. Whether the final outcome improves depends on how rules and behaviour adapt.
 
