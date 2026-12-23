@@ -6,6 +6,10 @@
 
 [中文版](article-zh.md)
 
+![An illustrated communal pasture with cattle and a rural village](assets/cover-pasture.png)
+
+*Illustration: a fictional communal pasture, AI-generated for this article; not a photograph of a documented location.*
+
 ## 1. A problem that engineering alone cannot solve
 
 Imagine ten engineers sharing a computing server with 100 CPU cores. Each engineer wants to finish a simulation as quickly as possible. Instead of requesting ten cores, one requests thirty; another requests fifty.
@@ -27,6 +31,10 @@ Economists distinguish goods using two properties:
 |---|---|---|
 | Access can be restricted | Private goods: food, clothing | Club goods: a paid digital library with spare capacity |
 | Access is difficult to restrict | Common-pool resources: open fisheries, groundwater | Public goods: street lighting, national defence |
+
+![Two-by-two classification of economic goods by rivalry and excludability](assets/goods-classification-en.svg)
+
+***Figure 1.** Common-pool resources combine rival use with costly exclusion. The examples are conditional on access rules and capacity.*
 
 A mathematical theorem can be used by many people at once. One person's knowledge of it does not reduce anyone else's access to that knowledge. In contrast, once someone catches a fish, that particular fish cannot be caught by someone else.
 
@@ -62,6 +70,10 @@ $$
 
 There is no arithmetic contradiction. The other nine farmers lose $15 each, so $85 minus $135 is exactly −$50.
 
+![Diverging bar chart showing individual net benefit of 85 dollars and community net loss of 50 dollars](assets/individual-collective-en.svg)
+
+***Figure 2.** Individual and collective net benefits calculated from the hypothetical pasture model.*
+
 This is a **negative externality**: some of the cost of an action falls on others. If every farmer follows the same incentive, the resource may be degraded. Importantly, nobody needs to be malicious or irrational for such a result to occur.
 
 Suppose there are $n$ farmers, private benefit $B$, and total damage $D$, shared equally. The conflict appears when
@@ -89,6 +101,10 @@ A community might define who may use a pasture, agree on herd limits, appoint pe
 Consider an irrigation canal delivering water to farms. The upstream farmers can take water first, leaving less for the downstream farmers. However, everyone may depend on cooperation to keep the canal functioning.
 
 In an illustrative arrangement, members could agree on a rotating distribution schedule. Each member contributes labour or money toward repairs. The community observes whether members take their agreed share and has a procedure to handle violations.
+
+![Schematic irrigation canal connecting upstream, midstream, and downstream farms with shared governance](assets/irrigation-system-en.svg)
+
+***Figure 3.** A conceptual illustration of irrigation governance; it does not depict a specific Nepalese irrigation system.*
 
 Ostrom's research on irrigation in Nepal presents evidence against the assumption that government-managed systems necessarily outperform farmer-managed ones [4, 5]. This is not a claim that traditional infrastructure is always superior. Rather, engineering improvements must be assessed together with the arrangements that govern water allocation and maintenance.
 
@@ -141,6 +157,10 @@ $$
 | 0.5 | 6.00 | 6.00 |
 | 0.8 | 15.00 | 9.00 |
 
+![Discounted payoff curves for cooperation and immediate exploitation intersect at discount factor 0.5 and payoff 6](assets/repeated-game-en.svg)
+
+***Figure 4.** Curves calculated directly from the two payoff equations. The crossover at δ = 0.5 follows from these hypothetical payoffs.*
+
 Under these assumptions, continued cooperation can be supported by self-interest when enough value is placed on future outcomes. The threshold is specific to these payoffs and the chosen strategy; it is not a universal constant.
 
 Real life complicates the model. People can misunderstand an action, forget a promise, face an unexpected emergency, or disagree about a rule. Permanent punishment may destroy cooperation after one accidental mistake. Monitoring, communication and proportionate consequences can matter more than an unforgiving strategy.
@@ -179,6 +199,10 @@ The lesson is not that an irrigation community should use a blockchain. It is th
 ## 9. Polycentric governance
 
 *Polycentric* describes arrangements with multiple centres of decision-making. For a river basin, local communities might determine the timing of irrigation while broader institutions coordinate overall extraction limits and handle disputes between communities.
+
+![Polycentric governance schematic connecting regional coordination, local communities, and individual users](assets/polycentric-governance-en.svg)
+
+***Figure 5.** A simplified example of coordination across scales, with local decision-making and connections among communities.*
 
 Local decision-making can use detailed information that would be expensive for a remote authority to obtain. Regional coordination can address effects that cross local boundaries. These levels may overlap, negotiate and sometimes conflict; polycentric governance is not simply a hierarchy or a synonym for decentralization [4].
 
